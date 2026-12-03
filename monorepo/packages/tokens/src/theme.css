@@ -1,0 +1,16 @@
+@theme {
+  --color-primary: #ffffff;
+  --color-secondary: #333333;
+  --color-fg: #fcfeff;
+  --color-fg-muted: #a5a3a6;
+  --color-fg-dim: #707070;
+  --color-base: #020003;
+  --color-card: #262626;
+  --color-border: #171717;
+  --color-accent: #8141f8;
+  --color-danger: #ff3f15;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --font-sans: system-ui, sans-serif;
+}

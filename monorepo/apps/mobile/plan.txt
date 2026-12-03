@@ -1,0 +1,56 @@
+TODO:
+PAGE (ОСТАЛОСЬ ПО ДИЗАЙНУ НАЧАЛЬНОМУ)
+  X 1. Onboarding (start screen) 6.2
+  X 2. Plans 5.1
+  X 3. Library
+  4. Collections
+  5. Global search
+  5.1. Filters
+УЖЕ ПОСЛЕ ДООСНОЩАЕМ всеми плюшками,
+что хотели изначально по плану марафону
++ РЕФАКТОР
+
+{/*
+  Header
+    Left side: Back button (arrow left)
+
+  Backdrop Image
+  Title
+
+  Meta line
+    RATING, age, year, duration, genre....
+
+  Description + AI summary btn no spoilers
+
+  Primary button
+    none      → [ + Add to library ]
+    want      → [ Start ]
+    progress  → [ Mark as done ]
+    done      → [ ✓ Done ] (not clickable)
+    dropped   → [ Dropped ]
+  LONG PRESS
+    opens full list of actions (want, progress, done, dropped)
+
+  Details
+        Cast / Director / Author / Developer / Studio — depends on type
+
+  Actions
+    add to Watchlist, add to collection, to share ...
+
+  Similar titles (Carousel)
+
+  Reviews (possible add review button)
+*/}
+
+{/*
+  Header
+    Left side: Logo (naming)
+    Right side: Bell (notifications)
+
+  Slider (continue "watching")
+    Buttons: Read more, Plus (to add wathlist)
+
+  Top picks for you (Carousel)
+
+  Popular (Carousel)
+*/}
