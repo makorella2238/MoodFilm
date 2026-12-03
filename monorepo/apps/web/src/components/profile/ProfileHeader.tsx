@@ -8,7 +8,7 @@ interface Props {
 
 export const ProfileHeader = ({ profile }: Props) => {
   const name = profile.displayName ?? profile.username
-  const meta = [profile.country, `Joined ${formatDate(profile.createdAt)}`]
+  const meta = [profile.country, `Joined ${-(profile.createdAt)}`]
     .filter(Boolean)
     .join(' · ')
 
